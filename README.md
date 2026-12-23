@@ -1,6 +1,6 @@
 # Lyric Miniplayer
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RCsyek5HY)
+[![jsDelivr hits](https://img.shields.io/jsdelivr/gh/hm/FO-SS/Spictify-Lyric-Miniplayer?style=for-the-badge&logo=jsdelivr&logoColor=white&color=FF5627)](https://www.jsdelivr.com/package/gh/FO-SS/Spictify-Lyric-Miniplayer?tab=stats)
 [![GitHub stars](https://img.shields.io/github/stars/FO-SS/Spictify-Lyric-Miniplayer?style=for-the-badge&logo=github&color=1DB954)](https://github.com/FO-SS/Spictify-Lyric-Miniplayer/stargazers)
 
 A Spicetify extension that creates a **floating Picture-in-Picture lyrics window** that stays on top of other applications — like YouTube's mini-player, but for lyrics!
